@@ -5,7 +5,6 @@ from datetime import datetime, time, timedelta
 import pandas as pd
 import streamlit as st
 
-from src import assignments as asg
 from src import storage
 from src import students as stu
 
