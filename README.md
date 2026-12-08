@@ -24,31 +24,6 @@
 - Python được cài đặt trên máy.
 - Các thư viện trong `requirements.txt`.
 
-## Cài đặt và chạy trên Windows
-
-Mở PowerShell tại thư mục dự án:
-
-```powershell
-cd C:\Users\HP\Downloads\TEST
-```
-
-Nếu dự án chưa có môi trường `.venv`, tạo một lần:
-
-```powershell
-py -m venv .venv
-```
-
-Cài thư viện và khởi động ứng dụng:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m streamlit run app.py --server.port 8502
-```
-
-Mở trình duyệt tại [http://localhost:8502](http://localhost:8502). Chạy lệnh từ thư mục dự án để Python tìm thấy các module trong `src/`. Không cần ghép các file mã nguồn lại với nhau.
-
-Để dừng ứng dụng, nhấn `Ctrl+C` trong cửa sổ PowerShell đang chạy Streamlit.
-
 ## Đăng nhập
 
 - **Giáo viên:** mật khẩu mặc định là `giaovien123`.
